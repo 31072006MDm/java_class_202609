@@ -1,8 +1,8 @@
 public class Main {
     public static void main(String[] args) {
-        int[][] data = Input.readData();
-        int[][] result = Compute.multiple(data);
+        String text = Input.readData();
+        String result = Compute.convert(text);
 
-        Output.display(result);
+        Output.display(text, result);
     }
 }
